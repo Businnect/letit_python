@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "letit"
+version = "0.0.2"
+description = "Python SDK for the LetIt API"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Businnect", email = "support@businnect.com" }]
+requires-python = ">=3.9"
+dependencies = [
+  "requests>=2.32.0",
+  "requests-toolbelt>=1.0.0",
+  "pydantic>=2.0.0",
+]
+
+[project.urls]
+Homepage = "https://letit.com"
+Repository = "https://github.com/Businnect/letit_python"
+
+[tool.setuptools]
+packages = ["letit", "letit.resources", "letit.schemas"]
